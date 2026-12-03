@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sharath Arkasali × Comet</title>
+<meta name="description" content="Business Analyst portfolio of Sharath Arkasali: case studies, dashboards and ideas for Comet.">
+<meta name="color-scheme" content="dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#07070d;--tx:#f4f4f8;--mu:#a3a3b5;--card:#12121c;--ln:#262636;--yel:#e8e02a;--pk:#ff4d8d;--or:#ff9a3c;--cy:#4de1ff;--vi:#8a6bff;
+color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 80px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;line-height:1.55;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:60}
+a{color:inherit}
+#sky{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+main,header,footer,.tick{position:relative;z-index:1}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.grad{background:linear-gradient(90deg,var(--yel),var(--or) 45%,var(--pk));-webkit-background-clip:text;background-clip:text;color:transparent}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:rgba(7,7,13,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--ln)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;height:68px}
+.logo{font-weight:700;font-size:24px;letter-spacing:-.02em;text-decoration:none;white-space:nowrap}
+.logo small{font-size:12px;font-weight:500;letter-spacing:.2em;color:var(--yel);margin-left:10px}
+nav{display:flex;gap:26px;align-items:center;font-weight:500;font-size:15px}
+nav a{text-decoration:none;color:var(--mu);transition:.2s}
+nav a:hover{color:#fff}
+nav a.cta{color:#07070d;background:var(--yel);padding:9px 18px;border-radius:99px;font-weight:700}
+@media(max-width:820px){nav a.h{display:none}.logo{font-size:17px}.logo small{display:none}}
+.hero{padding:70px 0 40px}
+.hg{display:grid;grid-template-columns:1fr 1.15fr;align-items:center;gap:10px;min-height:560px}
+@media(max-width:860px){.hg{grid-template-columns:1fr;min-height:0}}
+.pill{display:inline-flex;align-items:center;gap:9px;border:1px solid var(--ln);background:rgba(255,255,255,.04);padding:7px 14px;border-radius:99px;font-size:13px;letter-spacing:.04em;margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#3dff7a;box-shadow:0 0 0 0 rgba(61,255,122,.7);animation:pulse 1.8s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(61,255,122,0)}100%{box-shadow:0 0 0 0 rgba(61,255,122,0)}}
+.hero h2{font-size:clamp(18px,2.6vw,26px);font-weight:500;margin:0 0 4px;color:var(--mu)}
+.hero h1{font-size:clamp(50px,10vw,104px);line-height:.92;margin:0 0 20px;text-transform:uppercase;letter-spacing:-.025em}
+.hero p.sub{color:var(--mu);max-width:460px;margin:0 0 28px;font-size:17px}
+.bt{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:16px 28px;border-radius:99px;text-decoration:none;font-weight:700;font-size:15px;letter-spacing:.02em;transition:.25s;border:1.5px solid #fff}
+.btn.p{background:linear-gradient(90deg,var(--yel),var(--or));color:#111;border-color:transparent;box-shadow:0 10px 36px rgba(255,154,60,.35)}
+.btn.p:hover{transform:translateY(-3px);box-shadow:0 16px 44px rgba(255,154,60,.55)}
+.btn.g:hover{background:#fff;color:#111}
+.stage{position:relative;aspect-ratio:1.25/1}
+.glow{position:absolute;inset:8% 6%;background:radial-gradient(closest-side,rgba(255,77,141,.5),rgba(138,107,255,.28) 55%,transparent 75%);filter:blur(22px)}
+.orbit{position:absolute;inset:0;width:100%;height:100%;animation:spin 40s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.trail{position:absolute;left:-6%;top:6%;width:70%;opacity:.9;transform:rotate(-8deg)}
+.hshoe{position:absolute;inset:6% 2% 4%;width:96%;height:90%;animation:float 5s ease-in-out infinite;filter:drop-shadow(0 30px 30px rgba(0,0,0,.6))}
+@keyframes float{50%{transform:translateY(-16px) rotate(-2deg)}}
+.tick{overflow:hidden;border-block:1px solid var(--ln);background:rgba(255,255,255,.03);padding:14px 0;white-space:nowrap}
+.tick div{display:inline-block;animation:slide 28s linear infinite;font-weight:700;letter-spacing:.14em;text-transform:uppercase;font-size:14px;color:var(--mu)}
+.tick span{margin:0 26px}.tick b{color:var(--yel)}
+@keyframes slide{to{transform:translateX(-50%)}}
+section{padding:84px 0}
+.kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--yel);margin:0 0 10px}
+h3.t{font-size:clamp(28px,5.2vw,48px);margin:0 0 10px;text-transform:uppercase;letter-spacing:-.015em;line-height:1.05}
+.lead{color:var(--mu);max-width:700px;margin:0 0 34px}
+.glass{background:linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--ln);border-radius:20px;backdrop-filter:blur(6px)}
+.sku{display:grid;gap:28px;grid-template-columns:1fr 1.15fr;align-items:center}
+@media(max-width:800px){.sku{grid-template-columns:1fr}}
+.pic{padding:18px;position:relative;overflow:hidden}
+.pic:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 30% 20%,rgba(77,225,255,.22),transparent 60%)}
+.pic svg{position:relative;width:100%;height:auto;display:block;transition:transform .6s}
+.pic:hover svg{transform:rotate(-5deg) scale(1.04)}
+.specs{list-style:none;margin:0;padding:0}
+.specs li{padding:15px 16px;margin-bottom:10px;border:1px solid var(--ln);border-radius:14px;background:rgba(255,255,255,.03);transition:.25s}
+.specs li:hover{border-color:var(--yel);transform:translateX(6px)}
+.specs b{color:var(--yel);text-transform:uppercase;letter-spacing:.06em}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.num{padding:26px 22px;font-size:clamp(38px,6vw,56px);font-weight:700;line-height:1}
+.num small{display:block;font-size:13px;color:var(--mu);font-weight:400;margin-top:10px;line-height:1.4}
+.prod{border-radius:20px;overflow:hidden;background:var(--card);border:1px solid var(--ln);transition:.3s;display:flex;flex-direction:column}
+.prod:hover{transform:translateY(-8px);border-color:var(--pk);box-shadow:0 22px 50px rgba(255,77,141,.18)}
+.top{position:relative;height:190px;display:grid;place-items:center;overflow:hidden}
+.top svg{width:78%;height:auto;transition:transform .5s;filter:drop-shadow(0 14px 14px rgba(0,0,0,.45))}
+.prod:hover .top svg{transform:rotate(-7deg) scale(1.08)}
+.top em{position:absolute;top:14px;left:16px;font-style:normal;font-size:12px;letter-spacing:.16em;text-transform:uppercase;border:1px solid rgba(255,255,255,.7);padding:3px 9px;border-radius:99px;color:#fff}
+.top span{position:absolute;right:16px;bottom:6px;font-size:60px;font-weight:700;line-height:1;opacity:.28}
+.c1{background:linear-gradient(135deg,#7a1f4a,#ff4d8d)}.c2{background:linear-gradient(135deg,#0e6b4d,#3dff9a)}.c3{background:linear-gradient(135deg,#3a2a9a,#4de1ff)}.c4{background:linear-gradient(135deg,#b3541b,#ffd23c)}
+.pb{padding:20px;display:flex;flex-direction:column;flex:1}
+.pb h4{margin:0 0 8px;font-size:21px}
+.pb p{margin:0 0 14px;color:var(--mu);font-size:15px;flex:1}
+.chip{display:inline-block;font-size:11px;letter-spacing:.08em;text-transform:uppercase;border:1px solid var(--ln);padding:3px 10px;margin:0 5px 6px 0;border-radius:99px;color:#d6d6e2}
+.pb a{font-weight:700;color:var(--yel);text-underline-offset:4px;margin-top:6px}
+.bets{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.bet{padding:26px 24px}
+.bet i{font-style:normal;font-size:44px;font-weight:700;line-height:1;display:block;margin-bottom:10px}
+.bet h4{margin:0 0 8px;font-size:19px}
+.bet p{margin:0;color:var(--mu);font-size:15px}
+.contact .box{padding:clamp(28px,5vw,60px);text-align:center;position:relative;overflow:hidden;border-radius:28px;background:linear-gradient(135deg,rgba(255,77,141,.18),rgba(138,107,255,.18) 50%,rgba(77,225,255,.14))}
+.contact .lead{margin-inline:auto}
+.contact .btn{margin:0 6px 12px;background:rgba(255,255,255,.06);backdrop-filter:blur(4px)}
+.contact .btn.p{background:linear-gradient(90deg,var(--yel),var(--or))}
+.contact .cs{position:absolute;right:-30px;bottom:-30px;width:300px;opacity:.5;transform:rotate(-12deg);pointer-events:none}
+footer{padding:34px 0 50px;color:var(--mu);font-size:12.5px;border-top:1px solid var(--ln);background:rgba(7,7,13,.8)}
+footer strong{color:var(--tx)}
+.js .rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}
+.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.js .rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="tg" x1="0" x2="1"><stop offset="0" stop-color="#ff4d8d" stop-opacity="0"/><stop offset=".6" stop-color="#ff9a3c" stop-opacity=".7"/><stop offset="1" stop-color="#fff"/></linearGradient>
+    <symbol id="shoe" viewBox="0 0 420 240">
+      <ellipse cx="215" cy="216" rx="175" ry="12" fill="rgba(0,0,0,.4)"/>
+      <path d="M26 158C26 124 52 114 86 106L140 96C166 90 182 72 202 60C230 44 270 52 296 86C318 114 380 122 394 150L394 170C394 180 384 188 374 188L48 188C36 188 26 180 26 168Z" fill="var(--u)"/>
+      <path d="M296 86C318 114 380 122 394 150L394 170L330 170C330 130 316 104 296 86Z" fill="#000" opacity=".12"/>
+      <path d="M26 168H394V180C394 192 384 200 372 200H48C36 200 26 192 26 180Z" fill="var(--s)"/>
+      <path d="M26 164H394" stroke="var(--a)" stroke-width="4"/>
+      <path d="M190 76L218 122M214 68L242 116M238 70L266 114" stroke="var(--a)" stroke-width="8" stroke-linecap="round"/>
+      <path d="M118 130l16-8 4 18 20 4-18 14 6 20-20-12-14 12 4-20-18-10 20-6z" fill="var(--st)"/>
+      <path d="M60 126C80 114 112 108 140 102" stroke="var(--a)" stroke-width="2" fill="none" stroke-dasharray="5 4" opacity=".8"/>
+      <path d="M86 106C96 96 110 92 124 90" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".35" fill="none"/>
+    </symbol>
+    <symbol id="comet" viewBox="0 0 300 120">
+      <path d="M0 60C80 40 180 44 270 56L282 60L270 64C180 76 80 80 0 60Z" fill="url(#tg)"/>
+      <circle cx="282" cy="60" r="14" fill="#fff"/><circle cx="282" cy="60" r="26" fill="#fff" opacity=".18"/>
+    </symbol>
+  </defs>
+</svg>
+<canvas id="sky" aria-hidden="true"></canvas>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="Sharath Arkasali">SHARATH ARKASALI<small>× COMET</small></a>
+    <nav>
+      <a class="h" href="#specs">The Specs</a>
+      <a class="h" href="#drops">The Drops</a>
+      <a class="h" href="#bets">The Vault</a>
+      <a class="cta" href="#contact">Hire me</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero" style="padding-bottom:40px">
+  <div class="wrap hg">
+    <div>
+      <div class="pill"><i></i>Immediate joiner · Bangalore roles only</div>
+      <h2>A finer take on</h2>
+      <h1><span class="grad">Analytics</span></h1>
+      <p class="sub">Business analyst who turns messy problems into clear specs, sharp KPIs and shipped releases. This page is my application to Comet.</p>
+      <div class="bt"><a class="btn p" href="#drops">See my work</a><a class="btn g" href="#contact">Say hello</a></div>
+    </div>
+    <div class="stage" role="img" aria-label="Illustration of a sneaker flying through space with a comet trail">
+      <div class="glow"></div>
+      <svg class="orbit" viewBox="0 0 400 320" aria-hidden="true"><ellipse cx="200" cy="160" rx="190" ry="120" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="1.2" stroke-dasharray="3 7"/><circle cx="390" cy="160" r="6" fill="#4de1ff"/><circle cx="10" cy="160" r="4" fill="#ff4d8d"/></svg>
+      <svg class="trail" viewBox="0 0 300 120" aria-hidden="true"><use href="#comet"/></svg>
+      <svg class="hshoe" viewBox="0 0 420 240" style="--u:#f2e6d2;--s:#15151f;--a:#15151f;--st:#ff4d8d"><use href="#shoe"/></svg>
+    </div>
+  </div>
+</section>
+
+<div class="tick" aria-hidden="true"><div>
+  <span>SQL</span><b>★</b><span>Power BI</span><b>★</b><span>DAX</span><b>★</b><span>Jira</span><b>★</b><span>BRD / FRD</span><b>★</b><span>BPMN</span><b>★</b><span>User stories</span><b>★</b><span>UAT</span><b>★</b><span>Excel</span><b>★</b>
+  <span>SQL</span><b>★</b><span>Power BI</span><b>★</b><span>DAX</span><b>★</b><span>Jira</span><b>★</b><span>BRD / FRD</span><b>★</b><span>BPMN</span><b>★</b><span>User stories</span><b>★</b><span>UAT</span><b>★</b><span>Excel</span><b>★</b>
+</div></div>
+
+<section id="specs">
+  <div class="wrap">
+    <p class="kick rv">Product page</p>
+    <h3 class="t rv">Never shy. <span class="grad">Never sorry.</span></h3>
+    <p class="lead rv">Comet talks about craftsmanship from the sole to the final shoe. I’m an analytics-trained business analyst (2+ years at Infosys, PGPM in Analytics) who turns messy problems into clear specs, sharp KPIs and shipped releases. Here is how I’m built.</p>
+    <div class="sku">
+      <div class="pic glass rv"><svg viewBox="0 0 420 240" style="--u:#7a1f4a;--s:#f2e6d2;--a:#ff4d8d;--st:#f2e6d2" aria-hidden="true"><use href="#shoe"/></svg></div>
+      <ul class="specs rv">
+        <li><b>Sole · SQL.</b> Data validation across 5+ releases at Infosys, plus SQL analysis in my loan case study.</li>
+        <li><b>Upper · Power BI &amp; Excel.</b> A KPI dashboard in Power BI with DAX; pivots, XLOOKUP and VLOOKUP in Excel.</li>
+        <li><b>Lining · Agile &amp; Jira.</b> 10+ sprints with Business Analysts and developers; 80+ defects tracked and verified.</li>
+        <li><b>Laces · Specs &amp; stories.</b> BRD/FRD, user stories with Given/When/Then criteria, BPMN flows, wireframes, RTM.</li>
+        <li><b>Education.</b> PGPM in Analytics (SOIL Institute of Management), BCA (SBRR Mahajana First Grade College).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <p class="kick rv">By the numbers</p>
+    <h3 class="t rv">Proof, <span class="grad">not vibes</span></h3>
+    <p class="lead rv">Real figures from my Infosys years (Oil &amp; Gas, downstream energy) and my case studies.</p>
+    <div class="grid">
+      <div class="num glass rv"><span class="grad"><span data-n="80">80</span>+</span><small>functional defects tracked in Jira</small></div>
+      <div class="num glass rv"><span class="grad"><span data-n="10">10</span>+</span><small>sprints in a cross-functional Agile team</small></div>
+      <div class="num glass rv"><span class="grad"><span data-n="5">5</span>+</span><small>releases with SQL data validation</small></div>
+      <div class="num glass rv"><span class="grad"><span data-n="40">40</span>+</span><small>manual test scenarios executed</small></div>
+      <div class="num glass rv"><span class="grad">4–6 hrs</span><small>regression time saved per release</small></div>
+      <div class="num glass rv"><span class="grad"><span data-n="36">36</span></span><small>story points across 10 MediQueue stories</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="drops" style="padding-top:0">
+  <div class="wrap">
+    <p class="kick rv">The Drops</p>
+    <h3 class="t rv">Four case studies, <span class="grad">four drops</span></h3>
+    <p class="lead rv">Independent work on GitHub, built from problem to requirements to measurable goals.</p>
+    <div class="grid">
+      <article class="prod rv">
+        <div class="top c1"><em>Drop 01</em><span>01</span><svg viewBox="0 0 420 240" style="--u:#f2e6d2;--s:#2a0f1c;--a:#ff4d8d;--st:#7a1f4a" aria-hidden="true"><use href="#shoe"/></svg></div>
+        <div class="pb"><h4>MediQueue</h4>
+          <p>Live doctor-queue tracker for an outpatient clinic with 45–60 min waits and 20% no-shows. I set 60-day KPI targets, including a more than 50% cut in waiting time.</p>
+          <div><span class="chip">BPMN 2.0</span><span class="chip">3 wireframes</span><span class="chip">10 stories</span></div>
+          <a href="https://github.com/appusharath6190-jpg/MediQueue-Live-Doctor-Queue-Tracker-Business-Analysis-Case-Study">View on GitHub →</a></div>
+      </article>
+      <article class="prod rv">
+        <div class="top c2"><em>Drop 02</em><span>02</span><svg viewBox="0 0 420 240" style="--u:#0b1f17;--s:#f2e6d2;--a:#3dff9a;--st:#3dff9a" aria-hidden="true"><use href="#shoe"/></svg></div>
+        <div class="pb"><h4>Digital Personal Loan</h4>
+          <p>A retail-bank loan journey from application to decision and disbursal hand-off, with AS-IS/TO-BE maps, gap analysis, business rules, SQL analysis and UAT scenarios.</p>
+          <div><span class="chip">BRD/FRD</span><span class="chip">SQL</span><span class="chip">RTM</span></div>
+          <a href="https://github.com/appusharath6190-jpg/digital-personal-loan-origination-business-analyst-case-study">View on GitHub →</a></div>
+      </article>
+      <article class="prod rv">
+        <div class="top c3"><em>Drop 03</em><span>03</span><svg viewBox="0 0 420 240" style="--u:#f4f4f8;--s:#1c1450;--a:#1c1450;--st:#4de1ff" aria-hidden="true"><use href="#shoe"/></svg></div>
+        <div class="pb"><h4>Digital College Admission</h4>
+          <p>Redesigned a manual admission workflow into online applications, document validation, notifications and status tracking, with 6 user stories and a Jira backlog.</p>
+          <div><span class="chip">2 use cases</span><span class="chip">Jira</span><span class="chip">Draw.io</span></div>
+          <a href="https://github.com/appusharath6190-jpg/business-analyst-college-admission-case-study">View on GitHub →</a></div>
+      </article>
+      <article class="prod rv">
+        <div class="top c4"><em>Drop 04</em><span>04</span><svg viewBox="0 0 420 240" style="--u:#1a1208;--s:#ffd23c;--a:#ffd23c;--st:#ff9a3c" aria-hidden="true"><use href="#shoe"/></svg></div>
+        <div class="pb"><h4>Airline Ops Dashboard</h4>
+          <p>An interactive Power BI dashboard built with DAX to track operational KPIs, passenger trends and performance metrics for management reporting.</p>
+          <div><span class="chip">Power BI</span><span class="chip">DAX</span></div>
+          <a href="https://github.com/appusharath6190-jpg/Airline-Operations-PowerBI-Dashboard">View on GitHub →</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="bets" style="padding-top:0">
+  <div class="wrap">
+    <p class="kick rv">The Vault</p>
+    <h3 class="t rv">Three bets I’d test <span class="grad">at Comet</span></h3>
+    <p class="lead rv">Hypotheses from browsing your store, not claims. I’d validate each with data before shipping anything.</p>
+    <div class="bets">
+      <div class="bet glass rv"><i class="grad">01</i><h4>Turn “sold out” into signal</h4><p>Your store lets shoppers register to be notified by size. If those sign-ups are tracked by size and city, they could guide restocks and drop quantities. I’d check how many convert once stock returns.</p></div>
+      <div class="bet glass rv"><i class="grad">02</i><h4>Measure what “Find your model” really does</h4><p>The model finder should shorten the path to the right pair. I’d compare cart and purchase rates of shoppers who use it against those who don’t, then fix the biggest drop-off step first.</p></div>
+      <div class="bet glass rv"><i class="grad">03</i><h4>Make early-access drops teach us retention</h4><p>Early access with exclusive pricing creates a natural test group. I’d track whether early buyers come back for the next drop, and test which nudges bring them back sooner.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact" style="padding-top:0">
+  <div class="wrap">
+    <div class="box glass rv">
+      <svg class="cs" viewBox="0 0 420 240" style="--u:#f2e6d2;--s:#15151f;--a:#15151f;--st:#ff4d8d" aria-hidden="true"><use href="#shoe"/></svg>
+      <p class="kick">About me · Let’s talk</p>
+      <h3 class="t">Be a Comet. <span class="grad">Hire one.</span></h3>
+      <p class="lead">I’m an immediate joiner, looking for roles in Bangalore only. I’d love to work on the full product lifecycle with your team. My resume is on Google Drive.</p>
+      <a class="btn p" href="https://docs.google.com/document/d/13215pEXJFPteaRBVv4xwMjbqMB7EYaGL/edit?usp=sharing&amp;ouid=106108929249466865175&amp;rtpof=true&amp;sd=true">View my resume</a>
+      <a class="btn" href="mailto:appusharath6190@gmail.com">Email me</a>
+      <a class="btn" href="tel:+916361955046">+91 63619 55046</a>
+      <a class="btn" href="https://www.linkedin.com/in/sharath-arkasali">LinkedIn</a>
+      <a class="btn" href="https://github.com/appusharath6190-jpg">GitHub</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>Note &amp; disclaimer.</strong> This is an unofficial, fan-made application page created by Sharath Arkasali to express interest in a role at Comet. It is not affiliated with, endorsed by, or sponsored by Comet. The Comet name, brand, logo, designs, product names and all related rights belong to Comet (Grails Marketing Private Limited) and their respective owners. This page uses only original illustrations and a text wordmark inspired by Comet’s look and feel, and no Comet images or assets. All rights belong to Comet.
+    <p style="margin:14px 0 0">© 2026 Sharath Arkasali · Mysore, India · Immediate joiner · Bangalore roles only</p>
+  </div>
+</footer>
+
+<script>
+document.documentElement.classList.add('js');
+(function(){
+  var rm=window.matchMedia('(prefers-reduced-motion:reduce)').matches;
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);var n=e.target.querySelector('[data-n]');if(n&&!rm)count(n)}})},{threshold:.15});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+  function count(n){var t=+n.dataset.n,s=null;function f(ts){if(!s)s=ts;var p=Math.min((ts-s)/1100,1);n.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)}requestAnimationFrame(f)}
+  var c=document.getElementById('sky'),x=c.getContext('2d'),W,H,st=[],cm=[];
+  function size(){var d=Math.min(window.devicePixelRatio||1,2);W=c.width=innerWidth*d;H=c.height=innerHeight*d;st=[];for(var i=0;i<130;i++)st.push({x:Math.random()*W,y:Math.random()*H,r:(Math.random()*1.4+.3)*d,p:Math.random()*6.28,s:Math.random()*.02+.005})}
+  size();addEventListener('resize',size);
+  function spawn(){var d=Math.min(window.devicePixelRatio||1,2);cm.push({x:Math.random()*W*1.1,y:-20,vx:-(3+Math.random()*3)*d,vy:(2+Math.random()*2)*d,l:0})}
+  function draw(){
+    x.clearRect(0,0,W,H);
+    st.forEach(function(s){s.p+=s.s;x.globalAlpha=.35+.65*Math.abs(Math.sin(s.p));x.fillStyle='#fff';x.beginPath();x.arc(s.x,s.y,s.r,0,6.28);x.fill()});
+    x.globalAlpha=1;
+    if(!rm&&Math.random()<.012&&cm.length<3)spawn();
+    cm=cm.filter(function(m){m.x+=m.vx;m.y+=m.vy;m.l++;var g=x.createLinearGradient(m.x,m.y,m.x-m.vx*22,m.y-m.vy*22);g.addColorStop(0,'rgba(255,255,255,.95)');g.addColorStop(.4,'rgba(255,154,60,.5)');g.addColorStop(1,'rgba(255,77,141,0)');x.strokeStyle=g;x.lineWidth=2.2;x.beginPath();x.moveTo(m.x,m.y);x.lineTo(m.x-m.vx*22,m.y-m.vy*22);x.stroke();return m.y<H+40&&m.x>-200});
+    if(!rm)requestAnimationFrame(draw)
+  }
+  draw();
+})();
+</script>
+</body>
+</html>
